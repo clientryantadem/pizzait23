@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | PizzaKid</title><meta name="description" content="Photos of PizzaKid pizzas. Click a photo to enlarge it.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">PizzaKid</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html" aria-current="page">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
+<main id="main">
+<section><h1>Gallery</h1><p>Select a picture to enlarge it. Use the arrow keys to move between pictures and Esc to close.</p><div class="grid"><button class="thumb" type="button"><img src="images/margherita.svg" alt="Margherita pizza topped with melted mozzarella and fresh basil" width="400" height="400" loading="lazy"></button><button class="thumb" type="button"><img src="images/pepperoni.svg" alt="Pepperoni pizza covered in crisp pepperoni slices" width="400" height="400" loading="lazy"></button><button class="thumb" type="button"><img src="images/veggie.svg" alt="Garden veggie pizza with peppers, olives and red onion" width="400" height="400" loading="lazy"></button><button class="thumb" type="button"><img src="images/hawaiian.svg" alt="Hawaiian pizza with ham and pineapple chunks" width="400" height="400" loading="lazy"></button><button class="thumb" type="button"><img src="images/cheese.svg" alt="Four cheese pizza with a golden, bubbly top" width="400" height="400" loading="lazy"></button><button class="thumb" type="button"><img src="images/kid-mini.svg" alt="Mini Smiley pizza with olive eyes and a smile" width="400" height="400" loading="lazy"></button></div></section>
+<dialog id="lightbox" aria-label="Enlarged picture"><figure><img src="images/kid.svg" alt="" width="400" height="400"><figcaption></figcaption></figure><div class="row"><button class="btn alt prev" type="button">Previous</button><button class="btn alt next" type="button">Next</button><button class="btn close" type="button">Close</button></div></dialog>
+</main>
+<footer><div><h2>PizzaKid</h2><p>123 Mabini Street, Poblacion, Sample City<br>0917 000 0000<br>hello@pizzakid.example</p></div>
+<div><h2>Open daily</h2><p>10:00 AM to 9:00 PM</p></div>
+<p class="fine">PizzaKid is a fictional business made for the IT23 midterm. The pizza illustrations are original placeholders.</p></footer>
+<script src="js/main.js" defer></script></body></html>
